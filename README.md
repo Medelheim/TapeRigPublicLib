@@ -4,8 +4,9 @@ Free instrument sounds (SoundFonts, .sf2) for TapeRig, a simple audio editor for
 work in other programs that play SoundFonts. Collected and adapted by BlipWare.
 
 Thank you to everyone who recorded these and gave them away: the [FreePats project](https://freepats.zenvoid.org/)
-and and its contributors, [Versilian Studios](https://versilian-studios.com/), Ivy Audio, Lars Muldjord, TEC,
-ASmolBoy, Mildanner, Mx. K, Aburtos and src3453.
+and its contributors, [Versilian Studios](https://versilian-studios.com/), Ivy Audio, Lars Muldjord, TEC,
+ASmolBoy, Mildanner, Mx. K, Aburtos, src3453 and
+little-scale (Sebastian Tomczak).
 
 To use one, download the .zip, unzip it, and choose the .sf2 file as the sound of a MIDI track.
 
@@ -85,12 +86,17 @@ To use one, download the .zip, unzip it, and choose the .sf2 file as the sound o
 | **Master System and Game Gear** | Square wave, tom and a drum kit | [Mildanner](https://musical-artifacts.com/artifacts/5634) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [327 KB](sounds/master-system.zip) |
 | **SEGAudio** | Mega Drive: 121 instruments and 7 drum kits | [Aburtos](https://musical-artifacts.com/artifacts/2020) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [32 MB](sounds/segaudio.zip) |
 | **OPLL FM Chip** | YM2413, the chip of the MSX: 15 instruments and drums | [src3453](https://musical-artifacts.com/artifacts/4886) | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [9 MB](sounds/opll.zip) |
+| **Commodore 64** | SID 8580 chip: noise, pulse, saw and triangle, two versions of each | [little-scale (probably); uploaded by Pathilind Foundry](https://little-scale.blogspot.com/2009/10/commodore-64-sid-8580-basic-sample-pack.html) | [Labelled public domain on Polyphone](https://www.polyphone.io/en/soundfonts/synthesizers/2556-commodore-64-8580-sid) | [9 MB](sounds/commodore-64.zip) |
 
 ## Licences
 
 - **Public domain (CC0 1.0):** you may use, change and share these for anything, without asking.
   The credits here are a thank you. Full text: https://creativecommons.org/publicdomain/zero/1.0/
 - **Public domain (OPLL FM Chip):** its maker gave it away without conditions.
+- **Labelled public domain on Polyphone (Commodore 64 only):** the person who uploaded this set to
+  [Polyphone](https://www.polyphone.io/en/soundfonts/synthesizers/2556-commodore-64-8580-sid), Pathilind Foundry, labelled
+  it public domain. The recordings seem to be those of [little-scale (Sebastian Tomczak)](https://little-scale.blogspot.com/2009/10/commodore-64-sid-8580-basic-sample-pack.html),
+  whose page names no licence. If they are yours and you want them credited differently or taken down, please open an issue here.
 - **CC BY (Rock Drum Kit, Magical 8-Bit Waves, SmolNES, Game Boy Furnace, Master System and Game Gear):** you
   may use, change and share these for anything, also commercially, if you credit the maker named in the list,
   link to the licence and say what was changed.
@@ -113,5 +119,5 @@ Versilian Studios asks for credit, and asks that the recordings are not sold on 
 - **Rock Drum Kit, Electronic Drums, World Percussion:** the drums were moved to the standard MIDI drum keys.
 - **Made louder:** Ukulele, Rock Drum Kit, Electronic Drums, World Percussion, Timpani, Concert Harp, Xylophone, Kalimba, Glasses of Water, Game Boy Furnace, DefleGB, Master System and Game Gear.
 
-The console sounds imitate or record sound chips. They are not made or approved by Nintendo, Sega or any other
+The console sounds imitate or record sound chips. They are not made or approved by Nintendo, Sega, Commodore or any other
 console maker. The makers named here have not endorsed TapeRig or BlipWare.

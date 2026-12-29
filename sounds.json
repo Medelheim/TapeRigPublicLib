@@ -546,6 +546,19 @@
    "size": 9079983,
    "unpacked": 19205272,
    "sha256": "5debce877adaf093612605131e19ee2e3ae70fb052279bdb228fcfeb022312a9"
+  },
+  {
+   "file": "sounds/commodore-64.zip",
+   "name": "Commodore 64",
+   "group": "Game consoles",
+   "what": "SID 8580 chip: noise, pulse, saw and triangle, two versions of each",
+   "maker": "little-scale (probably); uploaded by Pathilind Foundry",
+   "page": "https://little-scale.blogspot.com/2009/10/commodore-64-sid-8580-basic-sample-pack.html",
+   "licence": "Labelled public domain on Polyphone",
+   "licencePage": "https://www.polyphone.io/en/soundfonts/synthesizers/2556-commodore-64-8580-sid",
+   "size": 9299865,
+   "unpacked": 11687550,
+   "sha256": "143833fad2c15479baf6273e1b83b4d08a9a5d0a4a23fc14b6d1f58bb739cdc2"
   }
  ]
 }
