@@ -4,7 +4,8 @@ Free instrument sounds (SoundFonts, .sf2) for TapeRig, a simple audio editor for
 work in other programs that play SoundFonts. Collected and adapted by BlipWare.
 
 Thank you to everyone who recorded these and gave them away: the [FreePats project](https://freepats.zenvoid.org/)
-and its contributors, [Versilian Studios](https://versilian-studios.com/), Ivy Audio and Lars Muldjord.
+and and its contributors, [Versilian Studios](https://versilian-studios.com/), Ivy Audio, Lars Muldjord, TEC,
+ASmolBoy, Mildanner, Mx. K, Aburtos and src3453.
 
 To use one, download the .zip, unzip it, and choose the .sf2 file as the sound of a MIDI track.
 
@@ -73,13 +74,30 @@ To use one, download the .zip, unzip it, and choose the .sf2 file as the sound o
 | **Synth Pads** | New Age, Bowed and Sweep | [FreePats, Strix SoundFont Team](https://freepats.zenvoid.org/Synthesizer/synth-pad.html) | [Public domain (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/) | [42 MB](sounds/synth-pads.zip) |
 | **Synth Effects** | Soundtrack, Crystal, Goblins, Sci-Fi | [Strix SoundFont Team, Elf of Happy and Love, FreePats](https://freepats.zenvoid.org/Synthesizer/synth-effects.html) | [Public domain (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/) | [71 MB](sounds/synth-effects.zip) |
 
+## Game consoles
+
+| Sound | What it is | Made by | Licence | Download |
+| --- | --- | --- | --- | --- |
+| **Magical 8-Bit Waves** | NES style: three pulse waves and the triangle | [TEC](https://musical-artifacts.com/artifacts/2823) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [1 KB](sounds/magical-8-bit.zip) |
+| **SmolNES Drums and Basses** | NES: a drum kit, 53 single drums, 5 basses and a hit | [ASmolBoy](https://musical-artifacts.com/artifacts/8526) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [2 MB](sounds/smolnes.zip) |
+| **Game Boy Furnace** | Pulse, wave, strings and a drum kit | [Mildanner](https://musical-artifacts.com/artifacts/4604) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [222 KB](sounds/game-boy-furnace.zip) |
+| **DefleGB** | Game Boy: 6 pulse sounds and noise | [Mx. K](https://musical-artifacts.com/artifacts/2177) | [WTFPL](http://www.wtfpl.net/about/) | [33 KB](sounds/deflegb.zip) |
+| **Master System and Game Gear** | Square wave, tom and a drum kit | [Mildanner](https://musical-artifacts.com/artifacts/5634) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [327 KB](sounds/master-system.zip) |
+| **SEGAudio** | Mega Drive: 121 instruments and 7 drum kits | [Aburtos](https://musical-artifacts.com/artifacts/2020) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [32 MB](sounds/segaudio.zip) |
+| **OPLL FM Chip** | YM2413, the chip of the MSX: 15 instruments and drums | [src3453](https://musical-artifacts.com/artifacts/4886) | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [9 MB](sounds/opll.zip) |
+
 ## Licences
 
 - **Public domain (CC0 1.0):** you may use, change and share these for anything, without asking.
   The credits here are a thank you. Full text: https://creativecommons.org/publicdomain/zero/1.0/
-- **CC BY 4.0 (the Rock Drum Kit only):** you may use, change and share it for anything, also commercially, if
-  you credit Lars Muldjord, link to the licence and say what was changed.
-  Full text: https://creativecommons.org/licenses/by/4.0/
+- **Public domain (OPLL FM Chip):** its maker gave it away without conditions.
+- **CC BY (Rock Drum Kit, Magical 8-Bit Waves, SmolNES, Game Boy Furnace, Master System and Game Gear):** you
+  may use, change and share these for anything, also commercially, if you credit the maker named in the list,
+  link to the licence and say what was changed.
+  Full text: https://creativecommons.org/licenses/by/4.0/ and https://creativecommons.org/licenses/by/3.0/
+- **CC BY-SA 4.0 (SEGAudio only):** as CC BY, and a changed version of it must be shared under the same licence.
+  That goes for the version here too. Full text: https://creativecommons.org/licenses/by-sa/4.0/
+- **WTFPL (DefleGB only):** you may do what you want with it. Full text: http://www.wtfpl.net/about/
 
 Versilian Studios asks for credit, and asks that the recordings are not sold on their own.
 
@@ -87,8 +105,13 @@ Versilian Studios asks for credit, and asks that the recordings are not sold on 
 
 - **Strings, Short and Plucked Strings, Brass:** built by BlipWare from the recordings of VSCO 2 Community
   Edition. Slow starts were cut, held notes got loops, and pitch and loudness were evened out.
+- **SmolNES:** a drum kit on the standard MIDI drum keys was made from its drums.
+- **SEGAudio:** the sounds got readable names. Seven sounds, one drum kit and two shouts in the other kits
+  were left out, most of them because they carry the name of a game.
+- **OPLL FM Chip:** sounds that were in it several times are there once.
 - **All others:** the sounds got new names and program numbers.
 - **Rock Drum Kit, Electronic Drums, World Percussion:** the drums were moved to the standard MIDI drum keys.
-- **Made louder:** Ukulele, Rock Drum Kit, Electronic Drums, World Percussion, Timpani, Concert Harp, Xylophone, Kalimba, Glasses of Water.
+- **Made louder:** Ukulele, Rock Drum Kit, Electronic Drums, World Percussion, Timpani, Concert Harp, Xylophone, Kalimba, Glasses of Water, Game Boy Furnace, DefleGB, Master System and Game Gear.
 
-The makers named here have not endorsed TapeRig or BlipWare.
+The console sounds imitate or record sound chips. They are not made or approved by Nintendo, Sega or any other
+console maker. The makers named here have not endorsed TapeRig or BlipWare.

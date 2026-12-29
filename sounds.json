@@ -455,6 +455,97 @@
    "size": 71274702,
    "unpacked": 72829934,
    "sha256": "d5d1c05b4c56d481c18af54cd47d63db008d368b10847e83339243c65ab2d015"
+  },
+  {
+   "file": "sounds/magical-8-bit.zip",
+   "name": "Magical 8-Bit Waves",
+   "group": "Game consoles",
+   "what": "NES style: three pulse waves and the triangle",
+   "maker": "TEC",
+   "page": "https://musical-artifacts.com/artifacts/2823",
+   "licence": "CC BY 3.0",
+   "licencePage": "https://creativecommons.org/licenses/by/3.0/",
+   "size": 1032,
+   "unpacked": 12924,
+   "sha256": "0d12ea928c24c4c01870b30166ae6acbd87dfd0f1af276405346dcb105c9615f"
+  },
+  {
+   "file": "sounds/smolnes.zip",
+   "name": "SmolNES Drums and Basses",
+   "group": "Game consoles",
+   "what": "NES: a drum kit, 53 single drums, 5 basses and a hit",
+   "maker": "ASmolBoy",
+   "page": "https://musical-artifacts.com/artifacts/8526",
+   "licence": "CC BY 4.0",
+   "licencePage": "https://creativecommons.org/licenses/by/4.0/",
+   "size": 1790274,
+   "unpacked": 2997196,
+   "sha256": "53fae1425e65ff343c1d61b4107048cc56966986d4fdfbb3548a2cdd9cbe7111"
+  },
+  {
+   "file": "sounds/game-boy-furnace.zip",
+   "name": "Game Boy Furnace",
+   "group": "Game consoles",
+   "what": "Pulse, wave, strings and a drum kit",
+   "maker": "Mildanner",
+   "page": "https://musical-artifacts.com/artifacts/4604",
+   "licence": "CC BY 3.0",
+   "licencePage": "https://creativecommons.org/licenses/by/3.0/",
+   "size": 222035,
+   "unpacked": 766002,
+   "sha256": "39573cfc3796fd5fd23d600632589ea6882115dfaed2f0ca18f1174b308ac849"
+  },
+  {
+   "file": "sounds/deflegb.zip",
+   "name": "DefleGB",
+   "group": "Game consoles",
+   "what": "Game Boy: 6 pulse sounds and noise",
+   "maker": "Mx. K",
+   "page": "https://musical-artifacts.com/artifacts/2177",
+   "licence": "WTFPL",
+   "licencePage": "http://www.wtfpl.net/about/",
+   "size": 32870,
+   "unpacked": 4631894,
+   "sha256": "2c85816212681944b3dcd95f5636a1e3b0fdcdc167e55efc480405ba3a65bec2"
+  },
+  {
+   "file": "sounds/master-system.zip",
+   "name": "Master System and Game Gear",
+   "group": "Game consoles",
+   "what": "Square wave, tom and a drum kit",
+   "maker": "Mildanner",
+   "page": "https://musical-artifacts.com/artifacts/5634",
+   "licence": "CC BY 3.0",
+   "licencePage": "https://creativecommons.org/licenses/by/3.0/",
+   "size": 327008,
+   "unpacked": 1761238,
+   "sha256": "74cdad4955404bbd42abfa3714f1ba276e0f32ec0530aff65104f9f5deba6b59"
+  },
+  {
+   "file": "sounds/segaudio.zip",
+   "name": "SEGAudio",
+   "group": "Game consoles",
+   "what": "Mega Drive: 121 instruments and 7 drum kits",
+   "maker": "Aburtos",
+   "page": "https://musical-artifacts.com/artifacts/2020",
+   "licence": "CC BY-SA 4.0",
+   "licencePage": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "size": 32380681,
+   "unpacked": 42584164,
+   "sha256": "ae458ae9ed57053ca95fe30103b84904e867661e525416403c272815fa689f6a"
+  },
+  {
+   "file": "sounds/opll.zip",
+   "name": "OPLL FM Chip",
+   "group": "Game consoles",
+   "what": "YM2413, the chip of the MSX: 15 instruments and drums",
+   "maker": "src3453",
+   "page": "https://musical-artifacts.com/artifacts/4886",
+   "licence": "Public domain",
+   "licencePage": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "size": 9079983,
+   "unpacked": 19205272,
+   "sha256": "5debce877adaf093612605131e19ee2e3ae70fb052279bdb228fcfeb022312a9"
   }
  ]
 }
