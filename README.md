@@ -1,14 +1,20 @@
-# TapeRig sounds
+# Sounds and effects for TapeRig
 
 Free instrument sounds (SoundFonts, .sf2) for TapeRig, a simple audio editor for Windows. They also
 work in other programs that play SoundFonts. Collected and adapted by BlipWare.
 
 Thank you to everyone who recorded these and gave them away: the [FreePats project](https://freepats.zenvoid.org/)
 and its contributors, [Versilian Studios](https://versilian-studios.com/), Ivy Audio, Lars Muldjord, TEC,
-ASmolBoy, Mildanner, Mx. K, Aburtos, src3453 and
+Frank Wen, ASmolBoy, Mildanner, Mx. K, Aburtos, src3453 and
 little-scale (Sebastian Tomczak).
 
 To use one, download the .zip, unzip it, and choose the .sf2 file as the sound of a MIDI track.
+
+## Many instruments
+
+| Sound | What it is | Made by | Licence | Download |
+| --- | --- | --- | --- | --- |
+| **Fluid R3 Stereo** | 27 instruments in stereo: the sounds that came with TapeRig before | [Frank Wen](https://packages.debian.org/stable/fluid-soundfont-gm) | [MIT](https://opensource.org/license/mit) | [45 MB](sounds/fluid-r3.zip) |
 
 ## Pianos and organs
 
@@ -88,6 +94,14 @@ To use one, download the .zip, unzip it, and choose the .sf2 file as the sound o
 | **OPLL FM Chip** | YM2413, the chip of the MSX: 15 instruments and drums | [src3453](https://musical-artifacts.com/artifacts/4886) | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [9 MB](sounds/opll.zip) |
 | **Commodore 64** | SID 8580 chip: noise, pulse, saw and triangle, two versions of each | [little-scale (probably); uploaded by Pathilind Foundry](https://little-scale.blogspot.com/2009/10/commodore-64-sid-8580-basic-sample-pack.html) | [Labelled public domain on Polyphone](https://www.polyphone.io/en/soundfonts/synthesizers/2556-commodore-64-8580-sid) | [9 MB](sounds/commodore-64.zip) |
 
+## Effects
+
+| Effects | What they are | Made by | Licence | Download |
+| --- | --- | --- | --- | --- |
+| **Airwindows** | 293 effects. A selection of the musical ones: tape, tubes, consoles, reverbs, echoes, distortion and more, for special colors and sounds. | [Chris Johnson](https://github.com/airwindows/airwindows) | [MIT](https://opensource.org/license/mit) | [2 MB](effects/airwindows-1.zip) |
+
+They only work in TapeRig, which downloads them with "Get more effects". Built by BlipWare from the source code of their maker, who has not endorsed TapeRig.
+
 ## Licences
 
 - **Public domain (CC0 1.0):** you may use, change and share these for anything, without asking.
@@ -103,6 +117,8 @@ To use one, download the .zip, unzip it, and choose the .sf2 file as the sound o
   Full text: https://creativecommons.org/licenses/by/4.0/ and https://creativecommons.org/licenses/by/3.0/
 - **CC BY-SA 4.0 (SEGAudio only):** as CC BY, and a changed version of it must be shared under the same licence.
   That goes for the version here too. Full text: https://creativecommons.org/licenses/by-sa/4.0/
+- **MIT (Fluid R3 Stereo, Airwindows):** you may use, change and share these for anything, if the licence text goes
+  along. It is in their .zip files, and here: https://opensource.org/license/mit
 - **WTFPL (DefleGB only):** you may do what you want with it. Full text: http://www.wtfpl.net/about/
 
 Versilian Studios asks for credit, and asks that the recordings are not sold on their own.
@@ -111,6 +127,7 @@ Versilian Studios asks for credit, and asks that the recordings are not sold on 
 
 - **Strings, Short and Plucked Strings, Brass:** built by BlipWare from the recordings of VSCO 2 Community
   Edition. Slow starts were cut, held notes got loops, and pitch and loudness were evened out.
+- **Fluid R3 Stereo:** a selection of 27 instruments, some under a shorter name. The recordings are unchanged.
 - **SmolNES:** a drum kit on the standard MIDI drum keys was made from its drums.
 - **SEGAudio:** the sounds got readable names. Seven sounds, one drum kit and two shouts in the other kits
   were left out, most of them because they carry the name of a game.

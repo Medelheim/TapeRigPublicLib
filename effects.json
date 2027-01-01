@@ -1,0 +1,18 @@
+{
+ "version": 1,
+ "packs": [
+  {
+   "for": 1,
+   "file": "effects/airwindows-1.zip",
+   "name": "Airwindows",
+   "maker": "Chris Johnson",
+   "page": "https://github.com/airwindows/airwindows",
+   "what": "A selection of the musical ones: tape, tubes, consoles, reverbs, echoes, distortion and more, for special colors and sounds.",
+   "licence": "MIT license",
+   "effects": 293,
+   "size": 1869926,
+   "unpacked": 5384192,
+   "sha256": "fbdf747f5d70b219350005ddd6efe214c8f894593755623090e9ecf7ed981f43"
+  }
+ ]
+}

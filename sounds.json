@@ -2,6 +2,19 @@
  "version": 1,
  "sounds": [
   {
+   "file": "sounds/fluid-r3.zip",
+   "name": "Fluid R3 Stereo",
+   "group": "Many instruments",
+   "what": "27 instruments in stereo: the sounds that came with TapeRig before",
+   "maker": "Frank Wen",
+   "page": "https://packages.debian.org/stable/fluid-soundfont-gm",
+   "licence": "MIT",
+   "licencePage": "https://opensource.org/license/mit",
+   "size": 44649298,
+   "unpacked": 52089176,
+   "sha256": "31675e19e3dc84a8e546181964f3cc20caf221a8ef3cbbab857806f3b8d4b6f8"
+  },
+  {
    "file": "sounds/upright-piano.zip",
    "name": "Upright Piano",
    "group": "Pianos and organs",
